@@ -1,3 +1,10 @@
-input_file=open('myfile.txt','r')
-for line in input_file:
-    print(line)    
+file_yj=open('name_professor.txt','w')
+file_yj.write('yj')
+file_yj.close()
+file_km=open('data/name_TA.txt','w')
+file_km.write('km')
+file_km.close()
+path='data/emails_yonsei.txt'
+file_emails=open(path,'w')
+file_emails.write('yj.ub@korea.ac.kr\nkyungmook.choi@korea.ac.kr')
+file_emails.close()
